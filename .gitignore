@@ -1,0 +1,8 @@
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+*.pt
+*.bin
+qwen25-lora/
+tiny_llm_from_scratch.pt
+input.txt
